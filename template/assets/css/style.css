@@ -1,0 +1,181 @@
+/* body section */
+*{
+    margin:0px;
+    padding:0px;
+}
+
+/* header section */
+header{
+    /* background: #1B3C53; */
+    /* background: #833AB4;
+    background: linear-gradient(90deg,rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 24%, rgba(252, 176, 69, 1) 57%); */
+    display: flex;
+    
+}
+header span{
+    font-size: 40px;
+    color:red;
+    width: 100%;
+    
+}
+
+header ul{
+    display: flex;
+    width: 90%;
+    justify-content: flex-end;
+    align-items: none;    
+    
+    /* margin: 0px; */
+}
+
+header ul a{
+    color:rgba(253, 29, 29, 1) ;
+    font-size: 40px;
+    border:2px solid rgba(253, 29, 29, 1);
+    margin:10px;
+    padding:10px;
+    text-decoration: none;
+    border-radius: 20px;
+    
+}
+header ul a:hover{
+    color:#1B3C53;
+    background: #D2C1B6;
+}
+
+header li{
+    list-style-type: none;
+}
+
+/* hero section */
+#heroImg{
+    height: 750px;
+    width: 100%;
+    position: absolute;
+    z-index: -1;
+}
+#heroImg img{    
+    height: 750px;
+    width: 100%;
+}
+#heroText{
+    position: relative;
+    height: 750px;
+    top:200px;
+    margin-left:30px
+}
+
+#heroText h1{
+    font-size: 85px;
+    text-shadow: 1px 1px #000000;
+    color:#ffffff;
+}
+#heroText h2{
+    font-size: 35px;
+    text-shadow: 2px 2px #000000;
+    color: #ffffff;
+
+}
+#heroText button{
+    background: #ffffff;
+    border: 2px solid #D2C1B6;
+    font-size: 25px;
+    color: #000000;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* about section */
+.container{
+    margin: 5% 10%;
+}
+.row{
+    display: flex;
+}
+.col-12{
+    width: 100%;
+}
+.col-6{
+    width: 50%;
+}
+.col-3{
+    width: 25%;
+}
+
+#secTitle{
+    width: 100%;
+    font-size:55px ;
+    text-align: center;
+    font-weight: bold;
+    color:#A58183;
+    text-shadow: 1px 1px red;
+}
+
+.abtImg img{
+    height: 450px;
+    width: 100%;
+    border-radius: 40px;
+}
+
+.abtText, .abtImg{
+    padding: 20px;
+}
+
+.abtText h1{
+    font-size: 45px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #A58183;
+    text-shadow: 2px 2px #000000;
+}
+
+.abtText p{
+    font-size: 28px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: justify;
+    margin-bottom: 45px;
+    color: #A58183;
+
+}
+
+/* services */
+.prod{
+    padding: 10px;
+}
+.prod img{
+    width: 90%;
+}
+.prod h3{
+    font-size: 35px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #A58183;
+    text-transform:capitalize;
+}
+
+.prod p{
+    font-size: 22px;
+    text-transform:capitalize;
+    
+}
+
+/* contact */
+.fa-brands{
+    font-size: 55px;
+    padding: 20px 20px;
+    color:#A58183
+}
+#ContactInfo{
+    font-size: 40px;
+    color: #A58183;
+}
+#ContactInfo li{
+    list-style-type: none;
+    padding: 20px 0px;
+}
+
+footer{
+    font-size: 55px;
+    text-align: center;
+    background: #080808c7;
+    color: #ffffff;
+    padding: 20px;
+}
